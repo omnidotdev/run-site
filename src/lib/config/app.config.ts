@@ -1,4 +1,7 @@
 const app = {
+  // Product id in the omni-api catalog SSOT (`catalog/products.ts` `id`).
+  // `bun brand:sync` pulls this product's logo kit into `public/brand`
+  productId: "run",
   name: "Run",
   // Mirrors the omni-api product catalog SSOT
   icon: "🏃",

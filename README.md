@@ -25,6 +25,7 @@ bun start    # serve the production build
 | `bun format` | Format with Biome |
 | `bun lint` | Lint with Biome |
 | `bun knip` | Report unused files, dependencies, and exports |
+| `bun brand:sync` | Pull the logo, favicons, and app icons from the Omni product catalog into `public/brand/` (commit the result) |
 
 ## Diagnostics
 
