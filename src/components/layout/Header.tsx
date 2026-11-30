@@ -13,7 +13,8 @@ const Header = () => {
               variant="unstyled"
               className="-ml-4 flex items-center gap-2"
             >
-              <img src="/favicon.svg" alt="" className="size-6" />
+              {/* synced catalog mark (`bun brand:sync`) */}
+              <img src="/brand/mark.svg" alt="" className="size-6" />
               <h1 className="font-bold text-xl">{app.name}</h1>
             </InternalLink>
 

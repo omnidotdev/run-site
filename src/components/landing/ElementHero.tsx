@@ -91,7 +91,7 @@ const ElementHero = () => {
 
             <div className="flex items-start justify-between text-muted-foreground text-sm">
               <span className="flex items-center gap-1.5 font-bold text-foreground text-lg">
-                <img src="/favicon.svg" alt="" className="size-5" />1
+                <img src="/brand/mark.svg" alt="" className="size-5" />1
               </span>
               <span className="text-right font-mono text-[11px] leading-snug">
                 run.sh

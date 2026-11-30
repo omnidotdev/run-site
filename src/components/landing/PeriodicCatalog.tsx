@@ -28,7 +28,7 @@ const elements: Record<string, Element> = {
     number: 1,
     symbol: "Rn",
     name: "run",
-    mark: "/favicon.svg",
+    mark: "/brand/mark.svg",
     href: "https://run.omni.dev",
     color: "#00965f",
   },
